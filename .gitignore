@@ -1,0 +1,14 @@
+# 本地运行产物（可能包含账号、IP 等隐私信息，请勿提交）
+config.json
+app.log
+app.log.old
+*.old
+*.log
+
+# 编译产物
+dist/
+bin/
+obj/
+*.exe
+*.pdb
+*.zip
